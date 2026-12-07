@@ -43,8 +43,8 @@ begin
 		comment on column dim_sales_facts.id is 'Уникальный код';
 		comment on column dim_sales_facts.company_id is 'Код компании';
 		comment on column dim_sales_facts.payment_type_id is 'Код типа операции';
-		comment on column dim_sales_facts.operation is 'Название операции (Наличные, безнал, возврат и т.д.)';
-		comment on column dim_sales_facts.amount is 'Размер операции';
+		comment on column dim_sales_facts.operation is 'Название типа операции (Наличные, безнал, возврат и т.д.)';
+		comment on column dim_sales_facts.amount is 'Выручка';
 		comment on column dim_sales_facts.time_id is 'Код временного отрезка';
 		
 		alter table dim_sales_facts add foreign key (company_id) references dim_companies (id);
